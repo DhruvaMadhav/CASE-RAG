@@ -10,3 +10,5 @@ __pycache__/
 /embedding models/**/*.index
 /embedding models/**/*.faiss
 
+# Dataset (exclude large original datasets)
+/Object_casedocs/
