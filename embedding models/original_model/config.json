@@ -1,0 +1,6 @@
+{
+  "model_name": "all-MiniLM-L6-v2",
+  "total_chunks": 18521,
+  "embedding_dimension": 384,
+  "index_type": "IndexIVFFlat"
+}

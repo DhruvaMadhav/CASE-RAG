@@ -1,0 +1,2802 @@
+[
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1977.txt_verdict",
+    "expected_case": "Sadhu Saran Singh v State of Uttar Pradesh and others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about the Representation of People Act, 1951",
+    "expected_chunk_id": "C2698.txt_verdict",
+    "expected_case": "Jafar Imam Naqvi v Election Commission of India",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about Section 165 of the Indian Penal Code",
+    "expected_chunk_id": "C794.txt_verdict",
+    "expected_case": "G. Mohan v State By Cbi, Bangalore",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "interpretation of All cases of Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974",
+    "expected_chunk_id": "C131.txt_verdict",
+    "expected_case": "Kavita w/o Sunder Shankardas Devidasani and another v State of Maharashtra and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about of the Negotiable Instruments Act, 1881",
+    "expected_chunk_id": "C805.txt_verdict",
+    "expected_case": "Pawan Kumar Ralli v Maninder Singh Narula",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Jitu @ Jitender v State Of M.P.?",
+    "expected_chunk_id": "C2304.txt_verdict",
+    "expected_case": "Jitu @ Jitender v State Of M.P.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C98.txt_verdict",
+    "expected_case": "Kalarimadathil Unni v State of Kerala",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of The first appellant is a company incorporated under the Companies Act, 1956",
+    "expected_chunk_id": "C1483.txt_verdict",
+    "expected_case": "Indian Oil Corporation Limited and Another v Ashok Kumar Arora",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of of the Arms Act, 1959",
+    "expected_chunk_id": "C1719.txt_verdict",
+    "expected_case": "Yogendra @ Yogesh & Ors. v State Of Rajasthan",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in State Of Himachal Pradesh & Anr. v M/S Himachal Techno Engineers & Anr.?",
+    "expected_chunk_id": "C1312.txt_verdict",
+    "expected_case": "State Of Himachal Pradesh & Anr. v M/S Himachal Techno Engineers & Anr.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State of Uttar Pradesh v Ramesh Prasad Misra and Another?",
+    "expected_chunk_id": "C580.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Ramesh Prasad Misra and Another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about section 34 of the Arbitration and Conciliation Act",
+    "expected_chunk_id": "C1312.txt_verdict",
+    "expected_case": "State Of Himachal Pradesh & Anr. v M/S Himachal Techno Engineers & Anr.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about Section 302 of the Indian Penal Code",
+    "expected_chunk_id": "C2304.txt_verdict",
+    "expected_case": "Jitu @ Jitender v State Of M.P.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "evil consequences such as forfeiture of pay and allowances, loss of seniority in his substantive rank, stoppage or postp?",
+    "expected_chunk_id": "C2541.txt_verdict",
+    "expected_case": "State of Uttar Pradesh and Others v Sughar Singh",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Legal cases involving Girja Shankar Misra",
+    "expected_chunk_id": "C1710.txt_verdict",
+    "expected_case": "Girja Shankar Misra v State Of U.P.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2085.txt_verdict",
+    "expected_case": "Boota Singh and Others v State of Punjab",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Shivram Anand Shiroor v Radhabai Shantram Kowshik and Another?",
+    "expected_chunk_id": "C291.txt_verdict",
+    "expected_case": "Shivram Anand Shiroor v Radhabai Shantram Kowshik and Another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Khatoon and others v State of U. P., through Principal Secretary and others?",
+    "expected_chunk_id": "C2555.txt_verdict",
+    "expected_case": "Khatoon and others v State of U. P., through Principal Secretary and others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in U. P. Pollution Control Board and Others v Kanoria Industrial Limited and Another?",
+    "expected_chunk_id": "C2387.txt_verdict",
+    "expected_case": "U. P. Pollution Control Board and Others v Kanoria Industrial Limited and Another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about of the Industrial Disputes Act, 1947",
+    "expected_chunk_id": "C1833.txt_verdict",
+    "expected_case": "Union of India and Another v Kankuben (Dead) By Lrs. and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Ambika Prasad And Another v State (Delhi Administration, Delhi)",
+    "expected_chunk_id": "C1472.txt_verdict",
+    "expected_case": "Ambika Prasad And Another v State (Delhi Administration, Delhi)",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of The petitioner is a society duly registered under the Societies Registration Act, 1860",
+    "expected_chunk_id": "C841.txt_verdict",
+    "expected_case": "Common Cause (A Regd. Society) v Union Of India & Anr.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Boota Singh and Others v State of Punjab?",
+    "expected_chunk_id": "C2085.txt_verdict",
+    "expected_case": "Boota Singh and Others v State of Punjab",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Gaya Yadav and others",
+    "expected_chunk_id": "C649.txt_verdict",
+    "expected_case": "Gaya Yadav and others v State of Bihar and others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Legal cases involving A. J. Peiris",
+    "expected_chunk_id": "C2755.txt_verdict",
+    "expected_case": "A. J. Peiris v State of Madras",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Moosa Husein Sanghar v State of Gujarat and Others",
+    "expected_chunk_id": "C1531.txt_verdict",
+    "expected_case": "Moosa Husein Sanghar v State of Gujarat and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Ram Baran Thakur",
+    "expected_chunk_id": "C1568.txt_verdict",
+    "expected_case": "Ram Baran Thakur v Managing Committee of C. A. M. H. S. School",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "interpretation of of the Land Acquisition Act, 1894",
+    "expected_chunk_id": "C2436.txt_verdict",
+    "expected_case": "Jai Krishan (Dead) Through Lrs. v State of Uttarakhand and others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of Section 498A of the Indian Penal Code",
+    "expected_chunk_id": "C255.txt_verdict",
+    "expected_case": "Eshwarappa v State of Karnataka",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Rajesh Bajaj v State Nct of Delhi and Others?",
+    "expected_chunk_id": "C150.txt_verdict",
+    "expected_case": "Rajesh Bajaj v State Nct of Delhi and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Uttar Pradesh",
+    "expected_chunk_id": "C1270.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Munesh",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Bhupendra Ratilal Thakkar and Another v Commissioner of Income Tax, Gujarat I, and Others?",
+    "expected_chunk_id": "C1301.txt_verdict",
+    "expected_case": "Bhupendra Ratilal Thakkar and Another v Commissioner of Income Tax, Gujarat I, and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Board Of School Education v Arun Rathi?",
+    "expected_chunk_id": "C668.txt_verdict",
+    "expected_case": "Board Of School Education v Arun Rathi",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1468.txt_verdict",
+    "expected_case": "Ballam Singh v State Of Harayana",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Suraj Mal Kailash Chand and Others v Union of India and Another?",
+    "expected_chunk_id": "C2522.txt_verdict",
+    "expected_case": "Suraj Mal Kailash Chand and Others v Union of India and Another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Mst. L.M.S. Ummu Saleema v B.B. Gujaral and Another",
+    "expected_chunk_id": "C2787.txt_verdict",
+    "expected_case": "Mst. L.M.S. Ummu Saleema v B.B. Gujaral and Another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Gaya Yadav and others v State of Bihar and others?",
+    "expected_chunk_id": "C649.txt_verdict",
+    "expected_case": "Gaya Yadav and others v State of Bihar and others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Uttar Pradesh",
+    "expected_chunk_id": "C2297.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v K. K. Gupta",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Legal cases involving Surendra and another",
+    "expected_chunk_id": "C2778.txt_verdict",
+    "expected_case": "Surendra and another v State Of U.P.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C929.txt_verdict",
+    "expected_case": "R.L. Bansal And Ors. v Union Of India And Ors.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Mukul Mahto and Others v State of Jharkhand and Another",
+    "expected_chunk_id": "C1297.txt_verdict",
+    "expected_case": "Mukul Mahto and Others v State of Jharkhand and Another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State of Maharashtra v Manjurrya and others?",
+    "expected_chunk_id": "C1065.txt_verdict",
+    "expected_case": "State of Maharashtra v Manjurrya and others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Somesh Tiwari v Union Of India And Others?",
+    "expected_chunk_id": "C712.txt_verdict",
+    "expected_case": "Somesh Tiwari v Union Of India And Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State Of Jharkhand & Ors v Shiv Karampal Sahu?",
+    "expected_chunk_id": "C862.txt_verdict",
+    "expected_case": "State Of Jharkhand & Ors v Shiv Karampal Sahu",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Parhlad and another",
+    "expected_chunk_id": "C2860.txt_verdict",
+    "expected_case": "Parhlad and another v State of Haryana",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Legal cases involving Shyamal Saha and another",
+    "expected_chunk_id": "C142.txt_verdict",
+    "expected_case": "Shyamal Saha and another v State of West Bengal",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "interpretation of which came into being in terms of the provisions of the Bihar Reorganisation Act, 2000",
+    "expected_chunk_id": "C862.txt_verdict",
+    "expected_case": "State Of Jharkhand & Ors v Shiv Karampal Sahu",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Legal cases involving Suresh",
+    "expected_chunk_id": "C1073.txt_verdict",
+    "expected_case": "Suresh v State Of Haryana",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in S S. Sharma and Others v Union of India and Others?",
+    "expected_chunk_id": "C2703.txt_verdict",
+    "expected_case": "S S. Sharma and Others v Union of India and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State of Uttar Pradesh v Sheo Lal and Others?",
+    "expected_chunk_id": "C2224.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Sheo Lal and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "compensation awarded is excessive?",
+    "expected_chunk_id": "C2460.txt_verdict",
+    "expected_case": "Municipal Corporation Of Delhi, Delhi v Association Of Victims Of Uphaar Tragedy And Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Legal cases involving Santosh Rani Jain & Anr.",
+    "expected_chunk_id": "C1585.txt_verdict",
+    "expected_case": "Santosh Rani Jain & Anr. v State Of West Bengal",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1225.txt_verdict",
+    "expected_case": "Ramu v State of U.P.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1359.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Jai Chand",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Jagdish Lal and Others v State of Haryana and Others",
+    "expected_chunk_id": "C869.txt_verdict",
+    "expected_case": "Jagdish Lal and Others v State of Haryana and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "such delay could have been condoned by the High Court in accordance with the provisions of the Act?",
+    "expected_chunk_id": "C805.txt_verdict",
+    "expected_case": "Pawan Kumar Ralli v Maninder Singh Narula",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Surendra and another v State Of U.P.",
+    "expected_chunk_id": "C2778.txt_verdict",
+    "expected_case": "Surendra and another v State Of U.P.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about of the Land Acquisition Act, 1894",
+    "expected_chunk_id": "C2436.txt_verdict",
+    "expected_case": "Jai Krishan (Dead) Through Lrs. v State of Uttarakhand and others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2224.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Sheo Lal and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Ballam Singh v State Of Harayana",
+    "expected_chunk_id": "C1468.txt_verdict",
+    "expected_case": "Ballam Singh v State Of Harayana",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of of the Prevention of Food Adulteration Act, 1954",
+    "expected_chunk_id": "C246.txt_verdict",
+    "expected_case": "Rupak Kumar v State of Bihar and another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about The petitioner is a society duly registered under the Societies Registration Act, 1860",
+    "expected_chunk_id": "C841.txt_verdict",
+    "expected_case": "Common Cause (A Regd. Society) v Union Of India & Anr.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Legal cases involving C.P. Subhash",
+    "expected_chunk_id": "C659.txt_verdict",
+    "expected_case": "C.P. Subhash v Inspector Of Police Chennai & Ors.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case State Of Himachal Pradesh & Anr. v M/S Himachal Techno Engineers & Anr.",
+    "expected_chunk_id": "C1312.txt_verdict",
+    "expected_case": "State Of Himachal Pradesh & Anr. v M/S Himachal Techno Engineers & Anr.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of of the Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974",
+    "expected_chunk_id": "C1531.txt_verdict",
+    "expected_case": "Moosa Husein Sanghar v State of Gujarat and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about Section 37 of the said Act",
+    "expected_chunk_id": "C261.txt_verdict",
+    "expected_case": "State of Bihar v Kalika Kuer @ Kalika Singh and others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Legal cases involving Suryanarayan Sahu and Others",
+    "expected_chunk_id": "C1280.txt_verdict",
+    "expected_case": "Suryanarayan Sahu and Others v Council of Scientific and Industrial Research",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Union of India v G. Chakrapani?",
+    "expected_chunk_id": "C1807.txt_verdict",
+    "expected_case": "Union of India v G. Chakrapani",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of of She Indian Forests Act, 1878",
+    "expected_chunk_id": "C2610.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Raja Mahendra Pal and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Eshwarappa v State of Karnataka?",
+    "expected_chunk_id": "C255.txt_verdict",
+    "expected_case": "Eshwarappa v State of Karnataka",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Neelakantan And Bros. Construction v Superintending Engineer, National Highways,Salem And Ors.?",
+    "expected_chunk_id": "C1808.txt_verdict",
+    "expected_case": "Neelakantan And Bros. Construction v Superintending Engineer, National Highways,Salem And Ors.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Kishan Chand & Ors v State Of U.P",
+    "expected_chunk_id": "C1368.txt_verdict",
+    "expected_case": "Kishan Chand & Ors v State Of U.P",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Common Cause (A Regd. Society) v Union Of India & Anr.",
+    "expected_chunk_id": "C841.txt_verdict",
+    "expected_case": "Common Cause (A Regd. Society) v Union Of India & Anr.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Suryanarayan Sahu and Others v Council of Scientific and Industrial Research",
+    "expected_chunk_id": "C1280.txt_verdict",
+    "expected_case": "Suryanarayan Sahu and Others v Council of Scientific and Industrial Research",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Maharashtra",
+    "expected_chunk_id": "C106.txt_verdict",
+    "expected_case": "State of Maharashtra v Suresh",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Hirdai Singh and another v State of Bihar and Others?",
+    "expected_chunk_id": "C1363.txt_verdict",
+    "expected_case": "Hirdai Singh and another v State of Bihar and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Jagdish Lal and Others v State of Haryana and Others?",
+    "expected_chunk_id": "C869.txt_verdict",
+    "expected_case": "Jagdish Lal and Others v State of Haryana and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Section 482 of the Code which we have extract",
+    "expected_chunk_id": "C2149.txt_verdict",
+    "expected_case": "B.S. Joshi and others v State of Haryana and another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in V.N. Sunanda Reddy & Ors. v State Of Andhra Pradesh & Ors.?",
+    "expected_chunk_id": "C1477.txt_verdict",
+    "expected_case": "V.N. Sunanda Reddy & Ors. v State Of Andhra Pradesh & Ors.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Neelakantan And Bros. Construction v Superintending Engineer, National Highways,Salem And Ors.",
+    "expected_chunk_id": "C1808.txt_verdict",
+    "expected_case": "Neelakantan And Bros. Construction v Superintending Engineer, National Highways,Salem And Ors.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Shyamal Saha and another v State of West Bengal?",
+    "expected_chunk_id": "C142.txt_verdict",
+    "expected_case": "Shyamal Saha and another v State of West Bengal",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Satish Kumar Jayanti Lal Dabgar v State of Gujarat?",
+    "expected_chunk_id": "C2631.txt_verdict",
+    "expected_case": "Satish Kumar Jayanti Lal Dabgar v State of Gujarat",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1178.txt_verdict",
+    "expected_case": "State Of Uttar Pradesh And Anr. v Kaushal Kishore Shukla",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Sadhu Saran Singh v State of Uttar Pradesh and others",
+    "expected_chunk_id": "C1977.txt_verdict",
+    "expected_case": "Sadhu Saran Singh v State of Uttar Pradesh and others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of Section 27 of the Arms Act",
+    "expected_chunk_id": "C1472.txt_verdict",
+    "expected_case": "Ambika Prasad And Another v State (Delhi Administration, Delhi)",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of Section 165 of the Indian Penal Code",
+    "expected_chunk_id": "C794.txt_verdict",
+    "expected_case": "G. Mohan v State By Cbi, Bangalore",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2755.txt_verdict",
+    "expected_case": "A. J. Peiris v State of Madras",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of of the Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974",
+    "expected_chunk_id": "C1731.txt_verdict",
+    "expected_case": "Nandoli Mohamed Rafeeq v Union of India and others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about All cases of Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974",
+    "expected_chunk_id": "C131.txt_verdict",
+    "expected_case": "Kavita w/o Sunder Shankardas Devidasani and another v State of Maharashtra and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "interpretation of Hotel and Lodging House Rates Central Act, 1947",
+    "expected_chunk_id": "C291.txt_verdict",
+    "expected_case": "Shivram Anand Shiroor v Radhabai Shantram Kowshik and Another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Eshwarappa v State of Karnataka",
+    "expected_chunk_id": "C255.txt_verdict",
+    "expected_case": "Eshwarappa v State of Karnataka",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Kishan Chand & Ors",
+    "expected_chunk_id": "C1368.txt_verdict",
+    "expected_case": "Kishan Chand & Ors v State Of U.P",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Kishan Chand & Ors v State Of U.P?",
+    "expected_chunk_id": "C1368.txt_verdict",
+    "expected_case": "Kishan Chand & Ors v State Of U.P",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Suryanarayan Sahu and Others v Council of Scientific and Industrial Research?",
+    "expected_chunk_id": "C1280.txt_verdict",
+    "expected_case": "Suryanarayan Sahu and Others v Council of Scientific and Industrial Research",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State of Tamil Nadu and Another v M.R. Alagappan and Others?",
+    "expected_chunk_id": "C721.txt_verdict",
+    "expected_case": "State of Tamil Nadu and Another v M.R. Alagappan and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of of the Constitution the petitioner contends that the provisions of the Administration of Evacuee Property Act, 1950",
+    "expected_chunk_id": "C2604.txt_verdict",
+    "expected_case": "Bawa Harigir v Assistant Custodian, Evacuee Property, Bhopal",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2470.txt_verdict",
+    "expected_case": "State of Madhya Pradesh v Ghanshyam Singh",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in (1) Rudrappa Ramappa Jainpur and others; (2) v State Of Karnataka?",
+    "expected_chunk_id": "C892.txt_verdict",
+    "expected_case": "(1) Rudrappa Ramappa Jainpur and others; (2) v State Of Karnataka",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about section 302 of the Penal Code",
+    "expected_chunk_id": "C303.txt_verdict",
+    "expected_case": "Sajjan Sharma v State Of Bihar",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Santosh Rani Jain & Anr. v State Of West Bengal?",
+    "expected_chunk_id": "C1585.txt_verdict",
+    "expected_case": "Santosh Rani Jain & Anr. v State Of West Bengal",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Kalpana Mazumdar v State of Orissa",
+    "expected_chunk_id": "C2247.txt_verdict",
+    "expected_case": "Kalpana Mazumdar v State of Orissa",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Kalarimadathil Unni",
+    "expected_chunk_id": "C98.txt_verdict",
+    "expected_case": "Kalarimadathil Unni v State of Kerala",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about Section 34 of the Indian Penal Code",
+    "expected_chunk_id": "C353.txt_verdict",
+    "expected_case": "Pratap Singh v State of Haryana",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in State of Himachal Pradesh v Lekh Raj and Another?",
+    "expected_chunk_id": "C1709.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Lekh Raj and Another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State of Maharashtra v Suresh?",
+    "expected_chunk_id": "C106.txt_verdict",
+    "expected_case": "State of Maharashtra v Suresh",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Ningappa Yallappa Hosamani and Others v State of Karnataka and Others?",
+    "expected_chunk_id": "C1964.txt_verdict",
+    "expected_case": "Ningappa Yallappa Hosamani and Others v State of Karnataka and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of Section 302 of the Indian Penal Code",
+    "expected_chunk_id": "C2304.txt_verdict",
+    "expected_case": "Jitu @ Jitender v State Of M.P.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of Section 114 of the Evidence Act",
+    "expected_chunk_id": "C2787.txt_verdict",
+    "expected_case": "Mst. L.M.S. Ummu Saleema v B.B. Gujaral and Another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about of the Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974",
+    "expected_chunk_id": "C1731.txt_verdict",
+    "expected_case": "Nandoli Mohamed Rafeeq v Union of India and others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Pukhraj v D. R. Kohli",
+    "expected_chunk_id": "C2181.txt_verdict",
+    "expected_case": "Pukhraj v D. R. Kohli",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2469.txt_verdict",
+    "expected_case": "S. L. Goswami v State of Madhya Pradesh",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about of the Prevention of Corruption Act, 1988",
+    "expected_chunk_id": "C2846.txt_verdict",
+    "expected_case": "Mukhtiar Singh (Since Deceased), Through his Lrs. v State of Punjab",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about Section 27 of the Arms Act",
+    "expected_chunk_id": "C1472.txt_verdict",
+    "expected_case": "Ambika Prasad And Another v State (Delhi Administration, Delhi)",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Moosa Husein Sanghar v State of Gujarat and Others?",
+    "expected_chunk_id": "C1531.txt_verdict",
+    "expected_case": "Moosa Husein Sanghar v State of Gujarat and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of of the Prevention of Corruption Act, 1988",
+    "expected_chunk_id": "C2846.txt_verdict",
+    "expected_case": "Mukhtiar Singh (Since Deceased), Through his Lrs. v State of Punjab",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in State of Himachal Pradesh v Jai Chand?",
+    "expected_chunk_id": "C1359.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Jai Chand",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Madhya Pradesh",
+    "expected_chunk_id": "C2470.txt_verdict",
+    "expected_case": "State of Madhya Pradesh v Ghanshyam Singh",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1585.txt_verdict",
+    "expected_case": "Santosh Rani Jain & Anr. v State Of West Bengal",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Santosh Rani Jain & Anr. v State Of West Bengal",
+    "expected_chunk_id": "C1585.txt_verdict",
+    "expected_case": "Santosh Rani Jain & Anr. v State Of West Bengal",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of Section 27 of the Evidence Act",
+    "expected_chunk_id": "C508.txt_verdict",
+    "expected_case": "Arjun and another v State of Chhattisgarh",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Legal cases involving Sadhu Saran Singh",
+    "expected_chunk_id": "C1977.txt_verdict",
+    "expected_case": "Sadhu Saran Singh v State of Uttar Pradesh and others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "a corporation established by statute or incorporated under law is instrumentality or agency of Government ?",
+    "expected_chunk_id": "C1198.txt_verdict",
+    "expected_case": "Som Prakash Rekhi v Union Of India & Anr.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Ram Baran Thakur v Managing Committee of C. A. M. H. S. School",
+    "expected_chunk_id": "C1568.txt_verdict",
+    "expected_case": "Ram Baran Thakur v Managing Committee of C. A. M. H. S. School",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Satish Kumar Jayanti Lal Dabgar v State of Gujarat",
+    "expected_chunk_id": "C2631.txt_verdict",
+    "expected_case": "Satish Kumar Jayanti Lal Dabgar v State of Gujarat",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Maharashtra",
+    "expected_chunk_id": "C1065.txt_verdict",
+    "expected_case": "State of Maharashtra v Manjurrya and others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case B.S. Joshi and others v State of Haryana and another",
+    "expected_chunk_id": "C2149.txt_verdict",
+    "expected_case": "B.S. Joshi and others v State of Haryana and another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Rajesh Bajaj v State Nct of Delhi and Others",
+    "expected_chunk_id": "C150.txt_verdict",
+    "expected_case": "Rajesh Bajaj v State Nct of Delhi and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of of theEssential Commodities Act, 1955",
+    "expected_chunk_id": "C2287.txt_verdict",
+    "expected_case": "Mahalakshmi Sugar Mills Company Limited and Another v Union of India and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Mukul Mahto and Others v State of Jharkhand and Another?",
+    "expected_chunk_id": "C1297.txt_verdict",
+    "expected_case": "Mukul Mahto and Others v State of Jharkhand and Another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Jitu @ Jitender v State Of M.P.",
+    "expected_chunk_id": "C2304.txt_verdict",
+    "expected_case": "Jitu @ Jitender v State Of M.P.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Prem Chand And Others v Union Of India",
+    "expected_chunk_id": "C1759.txt_verdict",
+    "expected_case": "Prem Chand And Others v Union Of India",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State of Himachal Pradesh v Raja Mahendra Pal and Others?",
+    "expected_chunk_id": "C2610.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Raja Mahendra Pal and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Satish Kumar Jayanti Lal Dabgar",
+    "expected_chunk_id": "C2631.txt_verdict",
+    "expected_case": "Satish Kumar Jayanti Lal Dabgar v State of Gujarat",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case State of Uttar Pradesh and Others v Sughar Singh",
+    "expected_chunk_id": "C2541.txt_verdict",
+    "expected_case": "State of Uttar Pradesh and Others v Sughar Singh",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State Of Jharkhand & Ors v Shiv Karampal Sahu",
+    "expected_chunk_id": "C862.txt_verdict",
+    "expected_case": "State Of Jharkhand & Ors v Shiv Karampal Sahu",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving S. L. Goswami",
+    "expected_chunk_id": "C2469.txt_verdict",
+    "expected_case": "S. L. Goswami v State of Madhya Pradesh",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about A of the Bihar Sales Tax Act, 1947",
+    "expected_chunk_id": "C1443.txt_verdict",
+    "expected_case": "State of Bihar v Rai Bahadur Hurdut Roy Moti Lall Jute Mills and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about Section 149 of the Indian Penal Code",
+    "expected_chunk_id": "C1964.txt_verdict",
+    "expected_case": "Ningappa Yallappa Hosamani and Others v State of Karnataka and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case State of Madhya Pradesh v G. C. Mandawar",
+    "expected_chunk_id": "C2243.txt_verdict",
+    "expected_case": "State of Madhya Pradesh v G. C. Mandawar",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Hirdai Singh and another v State of Bihar and Others",
+    "expected_chunk_id": "C1363.txt_verdict",
+    "expected_case": "Hirdai Singh and another v State of Bihar and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of Section 23 of the said Act",
+    "expected_chunk_id": "C2181.txt_verdict",
+    "expected_case": "Pukhraj v D. R. Kohli",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Vinay and others v State of Karnataka and another",
+    "expected_chunk_id": "C1383.txt_verdict",
+    "expected_case": "Vinay and others v State of Karnataka and another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Gauri Shankar Prasad v State of Bihar and Another",
+    "expected_chunk_id": "C2815.txt_verdict",
+    "expected_case": "Gauri Shankar Prasad v State of Bihar and Another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1363.txt_verdict",
+    "expected_case": "Hirdai Singh and another v State of Bihar and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Legal cases involving Surjit Kaur",
+    "expected_chunk_id": "C2708.txt_verdict",
+    "expected_case": "Surjit Kaur v D.S. Kapoor and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Kalarimadathil Unni v State of Kerala?",
+    "expected_chunk_id": "C98.txt_verdict",
+    "expected_case": "Kalarimadathil Unni v State of Kerala",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of The Board has been constituted under the provisions of the Haryana Board of School Education Act, 1969",
+    "expected_chunk_id": "C668.txt_verdict",
+    "expected_case": "Board Of School Education v Arun Rathi",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Nandoli Mohamed Rafeeq v Union of India and others",
+    "expected_chunk_id": "C1731.txt_verdict",
+    "expected_case": "Nandoli Mohamed Rafeeq v Union of India and others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "question, therefore, is whether the prohibition contained in statute is valid in law?",
+    "expected_chunk_id": "C2312.txt_verdict",
+    "expected_case": "Sushila Saw Mill v State Opf Orissa And Ors.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Girja Shankar Misra v State Of U.P.?",
+    "expected_chunk_id": "C1710.txt_verdict",
+    "expected_case": "Girja Shankar Misra v State Of U.P.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Section 23 of the said Act",
+    "expected_chunk_id": "C2181.txt_verdict",
+    "expected_case": "Pukhraj v D. R. Kohli",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Parhlad and another v State of Haryana?",
+    "expected_chunk_id": "C2860.txt_verdict",
+    "expected_case": "Parhlad and another v State of Haryana",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Ranjit Singh v State of Madhya Pradesh",
+    "expected_chunk_id": "C1463.txt_verdict",
+    "expected_case": "Ranjit Singh v State of Madhya Pradesh",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case U. P. Pollution Control Board and Others v Kanoria Industrial Limited and Another",
+    "expected_chunk_id": "C2387.txt_verdict",
+    "expected_case": "U. P. Pollution Control Board and Others v Kanoria Industrial Limited and Another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Somesh Tiwari",
+    "expected_chunk_id": "C712.txt_verdict",
+    "expected_case": "Somesh Tiwari v Union Of India And Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in State of Uttar Pradesh and Others v Sughar Singh?",
+    "expected_chunk_id": "C2541.txt_verdict",
+    "expected_case": "State of Uttar Pradesh and Others v Sughar Singh",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C142.txt_verdict",
+    "expected_case": "Shyamal Saha and another v State of West Bengal",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of Section 482 of the Code which we have extract",
+    "expected_chunk_id": "C2149.txt_verdict",
+    "expected_case": "B.S. Joshi and others v State of Haryana and another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of of the Industrial Disputes Act, 1947",
+    "expected_chunk_id": "C1833.txt_verdict",
+    "expected_case": "Union of India and Another v Kankuben (Dead) By Lrs. and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Bhupendra Ratilal Thakkar and Another v Commissioner of Income Tax, Gujarat I, and Others",
+    "expected_chunk_id": "C1301.txt_verdict",
+    "expected_case": "Bhupendra Ratilal Thakkar and Another v Commissioner of Income Tax, Gujarat I, and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Aniyoth Kunhamina Umma v Ministry of Rehabilitation Andothers?",
+    "expected_chunk_id": "C2497.txt_verdict",
+    "expected_case": "Aniyoth Kunhamina Umma v Ministry of Rehabilitation Andothers",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Madhya Pradesh",
+    "expected_chunk_id": "C2243.txt_verdict",
+    "expected_case": "State of Madhya Pradesh v G. C. Mandawar",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Common Cause (A Regd. Society) v Union Of India & Anr.?",
+    "expected_chunk_id": "C841.txt_verdict",
+    "expected_case": "Common Cause (A Regd. Society) v Union Of India & Anr.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Maharashtra v Suresh",
+    "expected_chunk_id": "C106.txt_verdict",
+    "expected_case": "State of Maharashtra v Suresh",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Uttar Pradesh and Others",
+    "expected_chunk_id": "C2541.txt_verdict",
+    "expected_case": "State of Uttar Pradesh and Others v Sughar Singh",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Surjit Kaur v D.S. Kapoor and Others",
+    "expected_chunk_id": "C2708.txt_verdict",
+    "expected_case": "Surjit Kaur v D.S. Kapoor and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case S S. Sharma and Others v Union of India and Others",
+    "expected_chunk_id": "C2703.txt_verdict",
+    "expected_case": "S S. Sharma and Others v Union of India and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Jafar Imam Naqvi v Election Commission of India",
+    "expected_chunk_id": "C2698.txt_verdict",
+    "expected_case": "Jafar Imam Naqvi v Election Commission of India",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Himachal Pradesh v Raja Mahendra Pal and Others",
+    "expected_chunk_id": "C2610.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Raja Mahendra Pal and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Phulia Tudu And Anr v The State Of Bihar (Now Jharkhand)?",
+    "expected_chunk_id": "C933.txt_verdict",
+    "expected_case": "Phulia Tudu And Anr v The State Of Bihar (Now Jharkhand)",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Gauri Shankar Prasad",
+    "expected_chunk_id": "C2815.txt_verdict",
+    "expected_case": "Gauri Shankar Prasad v State of Bihar and Another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C649.txt_verdict",
+    "expected_case": "Gaya Yadav and others v State of Bihar and others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Surendra and another v State Of U.P.?",
+    "expected_chunk_id": "C2778.txt_verdict",
+    "expected_case": "Surendra and another v State Of U.P.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case S. L. Goswami v State of Madhya Pradesh",
+    "expected_chunk_id": "C2469.txt_verdict",
+    "expected_case": "S. L. Goswami v State of Madhya Pradesh",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case C.P. Subhash v Inspector Of Police Chennai & Ors.",
+    "expected_chunk_id": "C659.txt_verdict",
+    "expected_case": "C.P. Subhash v Inspector Of Police Chennai & Ors.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Sajjan Sharma v State Of Bihar",
+    "expected_chunk_id": "C303.txt_verdict",
+    "expected_case": "Sajjan Sharma v State Of Bihar",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Ambika Prasad And Another v State (Delhi Administration, Delhi)?",
+    "expected_chunk_id": "C1472.txt_verdict",
+    "expected_case": "Ambika Prasad And Another v State (Delhi Administration, Delhi)",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about a notice was issued to both the petitioner and her husband to show cause why Kunhi Moosa Haji should not be declared an evacuee and his property as evacuee property under the provisions of the Administration of Evacuee Property Act, 1950",
+    "expected_chunk_id": "C2497.txt_verdict",
+    "expected_case": "Aniyoth Kunhamina Umma v Ministry of Rehabilitation Andothers",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Pawan Kumar Ralli v Maninder Singh Narula",
+    "expected_chunk_id": "C805.txt_verdict",
+    "expected_case": "Pawan Kumar Ralli v Maninder Singh Narula",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving R.L. Bansal And Ors.",
+    "expected_chunk_id": "C929.txt_verdict",
+    "expected_case": "R.L. Bansal And Ors. v Union Of India And Ors.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case A.V.R. And Co. And Ors. v Fairfield Cooperative Housing Societyltd. And Ors",
+    "expected_chunk_id": "C1776.txt_verdict",
+    "expected_case": "A.V.R. And Co. And Ors. v Fairfield Cooperative Housing Societyltd. And Ors",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving S S. Sharma and Others",
+    "expected_chunk_id": "C2703.txt_verdict",
+    "expected_case": "S S. Sharma and Others v Union of India and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Legal cases involving Hirdai Singh and another",
+    "expected_chunk_id": "C1363.txt_verdict",
+    "expected_case": "Hirdai Singh and another v State of Bihar and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2669.txt_verdict",
+    "expected_case": "Manjula Sinha v State of Uttar Pradesh and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1710.txt_verdict",
+    "expected_case": "Girja Shankar Misra v State Of U.P.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in R.L. Bansal And Ors. v Union Of India And Ors.?",
+    "expected_chunk_id": "C929.txt_verdict",
+    "expected_case": "R.L. Bansal And Ors. v Union Of India And Ors.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Bakhtawar and Another v State of Haryana",
+    "expected_chunk_id": "C1702.txt_verdict",
+    "expected_case": "Bakhtawar and Another v State of Haryana",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2860.txt_verdict",
+    "expected_case": "Parhlad and another v State of Haryana",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of Section 34 of the Indian Penal Code",
+    "expected_chunk_id": "C1297.txt_verdict",
+    "expected_case": "Mukul Mahto and Others v State of Jharkhand and Another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Ningappa Yallappa Hosamani and Others v State of Karnataka and Others",
+    "expected_chunk_id": "C1964.txt_verdict",
+    "expected_case": "Ningappa Yallappa Hosamani and Others v State of Karnataka and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1568.txt_verdict",
+    "expected_case": "Ram Baran Thakur v Managing Committee of C. A. M. H. S. School",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "question a deduction was allowable within the meaning of the proviso?",
+    "expected_chunk_id": "C1443.txt_verdict",
+    "expected_case": "State of Bihar v Rai Bahadur Hurdut Roy Moti Lall Jute Mills and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of Cess Act, 1977",
+    "expected_chunk_id": "C2387.txt_verdict",
+    "expected_case": "U. P. Pollution Control Board and Others v Kanoria Industrial Limited and Another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case G. Mohan v State By Cbi, Bangalore",
+    "expected_chunk_id": "C794.txt_verdict",
+    "expected_case": "G. Mohan v State By Cbi, Bangalore",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State Of Uttar Pradesh And Anr.",
+    "expected_chunk_id": "C1178.txt_verdict",
+    "expected_case": "State Of Uttar Pradesh And Anr. v Kaushal Kishore Shukla",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1807.txt_verdict",
+    "expected_case": "Union of India v G. Chakrapani",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Shyamal Saha and another v State of West Bengal",
+    "expected_chunk_id": "C142.txt_verdict",
+    "expected_case": "Shyamal Saha and another v State of West Bengal",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Sushila Saw Mill",
+    "expected_chunk_id": "C2312.txt_verdict",
+    "expected_case": "Sushila Saw Mill v State Opf Orissa And Ors.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Sushila Saw Mill v State Opf Orissa And Ors.?",
+    "expected_chunk_id": "C2312.txt_verdict",
+    "expected_case": "Sushila Saw Mill v State Opf Orissa And Ors.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Ramu v State of U.P.?",
+    "expected_chunk_id": "C1225.txt_verdict",
+    "expected_case": "Ramu v State of U.P.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about of the Arms Act, 1959",
+    "expected_chunk_id": "C1719.txt_verdict",
+    "expected_case": "Yogendra @ Yogesh & Ors. v State Of Rajasthan",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Yogendra @ Yogesh & Ors. v State Of Rajasthan?",
+    "expected_chunk_id": "C1719.txt_verdict",
+    "expected_case": "Yogendra @ Yogesh & Ors. v State Of Rajasthan",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "question is : how many accused participated in causing the mischief?",
+    "expected_chunk_id": "C1302.txt_verdict",
+    "expected_case": "Muthu Naicker and Others v State of Tamil Nadu",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "question was : whether their placement should be in the roster point reserved for Scheduled Castes and Backward Classes,?",
+    "expected_chunk_id": "C869.txt_verdict",
+    "expected_case": "Jagdish Lal and Others v State of Haryana and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Municipal Corporation Of Delhi, Delhi v Association Of Victims Of Uphaar Tragedy And Others",
+    "expected_chunk_id": "C2460.txt_verdict",
+    "expected_case": "Municipal Corporation Of Delhi, Delhi v Association Of Victims Of Uphaar Tragedy And Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Ghanshyam Sharma v Surendra Kumar Sharma and others",
+    "expected_chunk_id": "C2546.txt_verdict",
+    "expected_case": "Ghanshyam Sharma v Surendra Kumar Sharma and others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Himachal Pradesh",
+    "expected_chunk_id": "C1359.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Jai Chand",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2703.txt_verdict",
+    "expected_case": "S S. Sharma and Others v Union of India and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of of the Arbitration Act, 1940",
+    "expected_chunk_id": "C1808.txt_verdict",
+    "expected_case": "Neelakantan And Bros. Construction v Superintending Engineer, National Highways,Salem And Ors.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Phulia Tudu And Anr v The State Of Bihar (Now Jharkhand)",
+    "expected_chunk_id": "C933.txt_verdict",
+    "expected_case": "Phulia Tudu And Anr v The State Of Bihar (Now Jharkhand)",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Pawan Kumar Ralli v Maninder Singh Narula?",
+    "expected_chunk_id": "C805.txt_verdict",
+    "expected_case": "Pawan Kumar Ralli v Maninder Singh Narula",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Act, 1971",
+    "expected_chunk_id": "C1302.txt_verdict",
+    "expected_case": "Muthu Naicker and Others v State of Tamil Nadu",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in B.S. Joshi and others v State of Haryana and another?",
+    "expected_chunk_id": "C2149.txt_verdict",
+    "expected_case": "B.S. Joshi and others v State of Haryana and another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Uttar Pradesh v K. K. Gupta",
+    "expected_chunk_id": "C2297.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v K. K. Gupta",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Prem Chand And Others v Union Of India?",
+    "expected_chunk_id": "C1759.txt_verdict",
+    "expected_case": "Prem Chand And Others v Union Of India",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State of Madhya Pradesh v G. C. Mandawar?",
+    "expected_chunk_id": "C2243.txt_verdict",
+    "expected_case": "State of Madhya Pradesh v G. C. Mandawar",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2778.txt_verdict",
+    "expected_case": "Surendra and another v State Of U.P.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Registrar, High Court of Gujarat and Another v C.G. Sharma?",
+    "expected_chunk_id": "C2212.txt_verdict",
+    "expected_case": "Registrar, High Court of Gujarat and Another v C.G. Sharma",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Himachal Pradesh v Jai Chand",
+    "expected_chunk_id": "C1359.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Jai Chand",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Indian Oil Corporation Limited and Another v Ashok Kumar Arora",
+    "expected_chunk_id": "C1483.txt_verdict",
+    "expected_case": "Indian Oil Corporation Limited and Another v Ashok Kumar Arora",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Suraj Mal Kailash Chand and Others v Union of India and Another",
+    "expected_chunk_id": "C2522.txt_verdict",
+    "expected_case": "Suraj Mal Kailash Chand and Others v Union of India and Another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Bakhtawar and Another v State of Haryana?",
+    "expected_chunk_id": "C1702.txt_verdict",
+    "expected_case": "Bakhtawar and Another v State of Haryana",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Tamil Nadu and Another",
+    "expected_chunk_id": "C721.txt_verdict",
+    "expected_case": "State of Tamil Nadu and Another v M.R. Alagappan and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Jai Krishan (Dead) Through Lrs. v State of Uttarakhand and others?",
+    "expected_chunk_id": "C2436.txt_verdict",
+    "expected_case": "Jai Krishan (Dead) Through Lrs. v State of Uttarakhand and others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State Of Uttar Pradesh And Anr. v Kaushal Kishore Shukla?",
+    "expected_chunk_id": "C1178.txt_verdict",
+    "expected_case": "State Of Uttar Pradesh And Anr. v Kaushal Kishore Shukla",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Sushila Saw Mill v State Opf Orissa And Ors.",
+    "expected_chunk_id": "C2312.txt_verdict",
+    "expected_case": "Sushila Saw Mill v State Opf Orissa And Ors.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Manjula Sinha v State of Uttar Pradesh and Others",
+    "expected_chunk_id": "C2669.txt_verdict",
+    "expected_case": "Manjula Sinha v State of Uttar Pradesh and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Coal India Limited And Others",
+    "expected_chunk_id": "C2570.txt_verdict",
+    "expected_case": "Coal India Limited And Others v Saroj Kumar Mishra",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "on the allegations made in the complaint and the materials available on record, Section 197 of the Code of Criminal Proc?",
+    "expected_chunk_id": "C2815.txt_verdict",
+    "expected_case": "Gauri Shankar Prasad v State of Bihar and Another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of Section 138 of the Negotiable Instruments Act",
+    "expected_chunk_id": "C785.txt_verdict",
+    "expected_case": "S. A. Nanjundeswara v M. S. Varlak Agrotech Private Limited",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in State of Uttar Pradesh v Munesh?",
+    "expected_chunk_id": "C1270.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Munesh",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Ramu v State of U.P.",
+    "expected_chunk_id": "C1225.txt_verdict",
+    "expected_case": "Ramu v State of U.P.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case V.N. Sunanda Reddy & Ors. v State Of Andhra Pradesh & Ors.",
+    "expected_chunk_id": "C1477.txt_verdict",
+    "expected_case": "V.N. Sunanda Reddy & Ors. v State Of Andhra Pradesh & Ors.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Mukhtiar Singh (Since Deceased), Through his Lrs. v State of Punjab?",
+    "expected_chunk_id": "C2846.txt_verdict",
+    "expected_case": "Mukhtiar Singh (Since Deceased), Through his Lrs. v State of Punjab",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving State of Himachal Pradesh",
+    "expected_chunk_id": "C1709.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Lekh Raj and Another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "question, therefore, is whether the first respondent has committed the murder of his wife?",
+    "expected_chunk_id": "C580.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Ramesh Prasad Misra and Another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Coal India Limited And Others v Saroj Kumar Mishra",
+    "expected_chunk_id": "C2570.txt_verdict",
+    "expected_case": "Coal India Limited And Others v Saroj Kumar Mishra",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Suresh v State Of Haryana?",
+    "expected_chunk_id": "C1073.txt_verdict",
+    "expected_case": "Suresh v State Of Haryana",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Ghanshyam Sharma",
+    "expected_chunk_id": "C2546.txt_verdict",
+    "expected_case": "Ghanshyam Sharma v Surendra Kumar Sharma and others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Mukhtiar Singh (Since Deceased), Through his Lrs. v State of Punjab",
+    "expected_chunk_id": "C2846.txt_verdict",
+    "expected_case": "Mukhtiar Singh (Since Deceased), Through his Lrs. v State of Punjab",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of Section 4 of the Land Acquisition Act",
+    "expected_chunk_id": "C1759.txt_verdict",
+    "expected_case": "Prem Chand And Others v Union Of India",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2247.txt_verdict",
+    "expected_case": "Kalpana Mazumdar v State of Orissa",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Som Prakash Rekhi v Union Of India & Anr.",
+    "expected_chunk_id": "C1198.txt_verdict",
+    "expected_case": "Som Prakash Rekhi v Union Of India & Anr.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about of the Arbitration Act, 1940",
+    "expected_chunk_id": "C1808.txt_verdict",
+    "expected_case": "Neelakantan And Bros. Construction v Superintending Engineer, National Highways,Salem And Ors.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case State of Madhya Pradesh v Ghanshyam Singh",
+    "expected_chunk_id": "C2470.txt_verdict",
+    "expected_case": "State of Madhya Pradesh v Ghanshyam Singh",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about section 15A of the Bombay Rent Act",
+    "expected_chunk_id": "C1776.txt_verdict",
+    "expected_case": "A.V.R. And Co. And Ors. v Fairfield Cooperative Housing Societyltd. And Ors",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C892.txt_verdict",
+    "expected_case": "(1) Rudrappa Ramappa Jainpur and others; (2) v State Of Karnataka",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1702.txt_verdict",
+    "expected_case": "Bakhtawar and Another v State of Haryana",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Legal cases involving Kalpana Mazumdar",
+    "expected_chunk_id": "C2247.txt_verdict",
+    "expected_case": "Kalpana Mazumdar v State of Orissa",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about Section 34 of the Indian Penal Code",
+    "expected_chunk_id": "C933.txt_verdict",
+    "expected_case": "Phulia Tudu And Anr v The State Of Bihar (Now Jharkhand)",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "interpretation of of the Essential Commodities Act, 1955",
+    "expected_chunk_id": "C2522.txt_verdict",
+    "expected_case": "Suraj Mal Kailash Chand and Others v Union of India and Another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Mahalakshmi Sugar Mills Company Limited and Another v Union of India and Others?",
+    "expected_chunk_id": "C2287.txt_verdict",
+    "expected_case": "Mahalakshmi Sugar Mills Company Limited and Another v Union of India and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Bakhtawar and Another",
+    "expected_chunk_id": "C1702.txt_verdict",
+    "expected_case": "Bakhtawar and Another v State of Haryana",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Union of India v G. Chakrapani",
+    "expected_chunk_id": "C1807.txt_verdict",
+    "expected_case": "Union of India v G. Chakrapani",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Section 138 of the Negotiable Instruments Act",
+    "expected_chunk_id": "C785.txt_verdict",
+    "expected_case": "S. A. Nanjundeswara v M. S. Varlak Agrotech Private Limited",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "interpretation of a notice was issued to both the petitioner and her husband to show cause why Kunhi Moosa Haji should not be declared an evacuee and his property as evacuee property under the provisions of the Administration of Evacuee Property Act, 1950",
+    "expected_chunk_id": "C2497.txt_verdict",
+    "expected_case": "Aniyoth Kunhamina Umma v Ministry of Rehabilitation Andothers",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case State of Bihar v Rai Bahadur Hurdut Roy Moti Lall Jute Mills and Others",
+    "expected_chunk_id": "C1443.txt_verdict",
+    "expected_case": "State of Bihar v Rai Bahadur Hurdut Roy Moti Lall Jute Mills and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1800.txt_verdict",
+    "expected_case": "Deepak v State of Chhattisgarh",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about Cess Act, 1977",
+    "expected_chunk_id": "C2387.txt_verdict",
+    "expected_case": "U. P. Pollution Control Board and Others v Kanoria Industrial Limited and Another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in S. A. Nanjundeswara v M. S. Varlak Agrotech Private Limited?",
+    "expected_chunk_id": "C785.txt_verdict",
+    "expected_case": "S. A. Nanjundeswara v M. S. Varlak Agrotech Private Limited",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Ballam Singh",
+    "expected_chunk_id": "C1468.txt_verdict",
+    "expected_case": "Ballam Singh v State Of Harayana",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Ballam Singh v State Of Harayana?",
+    "expected_chunk_id": "C1468.txt_verdict",
+    "expected_case": "Ballam Singh v State Of Harayana",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Jagdish Lal and Others",
+    "expected_chunk_id": "C869.txt_verdict",
+    "expected_case": "Jagdish Lal and Others v State of Haryana and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in State of Bihar v Rai Bahadur Hurdut Roy Moti Lall Jute Mills and Others?",
+    "expected_chunk_id": "C1443.txt_verdict",
+    "expected_case": "State of Bihar v Rai Bahadur Hurdut Roy Moti Lall Jute Mills and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Muthu Naicker and Others v State of Tamil Nadu",
+    "expected_chunk_id": "C1302.txt_verdict",
+    "expected_case": "Muthu Naicker and Others v State of Tamil Nadu",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Kavita w/o Sunder Shankardas Devidasani and another v State of Maharashtra and Others?",
+    "expected_chunk_id": "C131.txt_verdict",
+    "expected_case": "Kavita w/o Sunder Shankardas Devidasani and another v State of Maharashtra and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Uttar Pradesh v Munesh",
+    "expected_chunk_id": "C1270.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Munesh",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1463.txt_verdict",
+    "expected_case": "Ranjit Singh v State of Madhya Pradesh",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about Section 114 of the Evidence Act",
+    "expected_chunk_id": "C2787.txt_verdict",
+    "expected_case": "Mst. L.M.S. Ummu Saleema v B.B. Gujaral and Another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Sajjan Sharma v State Of Bihar?",
+    "expected_chunk_id": "C303.txt_verdict",
+    "expected_case": "Sajjan Sharma v State Of Bihar",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Jai Krishan (Dead) Through Lrs. v State of Uttarakhand and others",
+    "expected_chunk_id": "C2436.txt_verdict",
+    "expected_case": "Jai Krishan (Dead) Through Lrs. v State of Uttarakhand and others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Section 4 of the Land Acquisition Act",
+    "expected_chunk_id": "C2555.txt_verdict",
+    "expected_case": "Khatoon and others v State of U. P., through Principal Secretary and others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2546.txt_verdict",
+    "expected_case": "Ghanshyam Sharma v Surendra Kumar Sharma and others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2708.txt_verdict",
+    "expected_case": "Surjit Kaur v D.S. Kapoor and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about of She Indian Forests Act, 1878",
+    "expected_chunk_id": "C2610.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Raja Mahendra Pal and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1073.txt_verdict",
+    "expected_case": "Suresh v State Of Haryana",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Rajaram and Others v State of Madhya Pradesh",
+    "expected_chunk_id": "C840.txt_verdict",
+    "expected_case": "Rajaram and Others v State of Madhya Pradesh",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Registrar, High Court of Gujarat and Another v C.G. Sharma",
+    "expected_chunk_id": "C2212.txt_verdict",
+    "expected_case": "Registrar, High Court of Gujarat and Another v C.G. Sharma",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Boota Singh and Others v State of Punjab",
+    "expected_chunk_id": "C2085.txt_verdict",
+    "expected_case": "Boota Singh and Others v State of Punjab",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Ram Baran Thakur v Managing Committee of C. A. M. H. S. School?",
+    "expected_chunk_id": "C1568.txt_verdict",
+    "expected_case": "Ram Baran Thakur v Managing Committee of C. A. M. H. S. School",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1383.txt_verdict",
+    "expected_case": "Vinay and others v State of Karnataka and another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Deepak v State of Chhattisgarh?",
+    "expected_chunk_id": "C1800.txt_verdict",
+    "expected_case": "Deepak v State of Chhattisgarh",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Ramu",
+    "expected_chunk_id": "C1225.txt_verdict",
+    "expected_case": "Ramu v State of U.P.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Shivram Anand Shiroor v Radhabai Shantram Kowshik and Another",
+    "expected_chunk_id": "C291.txt_verdict",
+    "expected_case": "Shivram Anand Shiroor v Radhabai Shantram Kowshik and Another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about of theEssential Commodities Act, 1955",
+    "expected_chunk_id": "C2287.txt_verdict",
+    "expected_case": "Mahalakshmi Sugar Mills Company Limited and Another v Union of India and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1280.txt_verdict",
+    "expected_case": "Suryanarayan Sahu and Others v Council of Scientific and Industrial Research",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2570.txt_verdict",
+    "expected_case": "Coal India Limited And Others v Saroj Kumar Mishra",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about The Andhra Pradesh Official language Act, 1966",
+    "expected_chunk_id": "C1477.txt_verdict",
+    "expected_case": "V.N. Sunanda Reddy & Ors. v State Of Andhra Pradesh & Ors.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about Section 4 of the Land Acquisition Act",
+    "expected_chunk_id": "C1759.txt_verdict",
+    "expected_case": "Prem Chand And Others v Union Of India",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C106.txt_verdict",
+    "expected_case": "State of Maharashtra v Suresh",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Muthu Naicker and Others v State of Tamil Nadu?",
+    "expected_chunk_id": "C1302.txt_verdict",
+    "expected_case": "Muthu Naicker and Others v State of Tamil Nadu",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Sadhu Saran Singh v State of Uttar Pradesh and others?",
+    "expected_chunk_id": "C1977.txt_verdict",
+    "expected_case": "Sadhu Saran Singh v State of Uttar Pradesh and others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Bihar v Kalika Kuer @ Kalika Singh and others",
+    "expected_chunk_id": "C261.txt_verdict",
+    "expected_case": "State of Bihar v Kalika Kuer @ Kalika Singh and others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Deepak v State of Chhattisgarh",
+    "expected_chunk_id": "C1800.txt_verdict",
+    "expected_case": "Deepak v State of Chhattisgarh",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of tax Act, 1961",
+    "expected_chunk_id": "C1301.txt_verdict",
+    "expected_case": "Bhupendra Ratilal Thakkar and Another v Commissioner of Income Tax, Gujarat I, and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case (1) Rudrappa Ramappa Jainpur and others; (2) v State Of Karnataka",
+    "expected_chunk_id": "C892.txt_verdict",
+    "expected_case": "(1) Rudrappa Ramappa Jainpur and others; (2) v State Of Karnataka",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in State of Bihar v Kalika Kuer @ Kalika Singh and others?",
+    "expected_chunk_id": "C261.txt_verdict",
+    "expected_case": "State of Bihar v Kalika Kuer @ Kalika Singh and others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Uttar Pradesh v Sheo Lal and Others",
+    "expected_chunk_id": "C2224.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Sheo Lal and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about of the Constitution the petitioner contends that the provisions of the Administration of Evacuee Property Act, 1950",
+    "expected_chunk_id": "C2604.txt_verdict",
+    "expected_case": "Bawa Harigir v Assistant Custodian, Evacuee Property, Bhopal",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Aniyoth Kunhamina Umma v Ministry of Rehabilitation Andothers",
+    "expected_chunk_id": "C2497.txt_verdict",
+    "expected_case": "Aniyoth Kunhamina Umma v Ministry of Rehabilitation Andothers",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of The Andhra Pradesh Official language Act, 1966",
+    "expected_chunk_id": "C1477.txt_verdict",
+    "expected_case": "V.N. Sunanda Reddy & Ors. v State Of Andhra Pradesh & Ors.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in State of Madhya Pradesh v Ghanshyam Singh?",
+    "expected_chunk_id": "C2470.txt_verdict",
+    "expected_case": "State of Madhya Pradesh v Ghanshyam Singh",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Registrar, High Court of Gujarat and Another",
+    "expected_chunk_id": "C2212.txt_verdict",
+    "expected_case": "Registrar, High Court of Gujarat and Another v C.G. Sharma",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1270.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Munesh",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Legal cases involving Ranjit Singh",
+    "expected_chunk_id": "C1463.txt_verdict",
+    "expected_case": "Ranjit Singh v State of Madhya Pradesh",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Ranjit Singh v State of Madhya Pradesh?",
+    "expected_chunk_id": "C1463.txt_verdict",
+    "expected_case": "Ranjit Singh v State of Madhya Pradesh",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Pratap Singh v State of Haryana?",
+    "expected_chunk_id": "C353.txt_verdict",
+    "expected_case": "Pratap Singh v State of Haryana",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of Act, 1970",
+    "expected_chunk_id": "C840.txt_verdict",
+    "expected_case": "Rajaram and Others v State of Madhya Pradesh",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Union of India and Another v Kankuben (Dead) By Lrs. and Others?",
+    "expected_chunk_id": "C1833.txt_verdict",
+    "expected_case": "Union of India and Another v Kankuben (Dead) By Lrs. and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2297.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v K. K. Gupta",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in State of Uttar Pradesh v K. K. Gupta?",
+    "expected_chunk_id": "C2297.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v K. K. Gupta",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about The Board has been constituted under the provisions of the Haryana Board of School Education Act, 1969",
+    "expected_chunk_id": "C668.txt_verdict",
+    "expected_case": "Board Of School Education v Arun Rathi",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "interpretation of Section 4 of the Land Acquisition Act",
+    "expected_chunk_id": "C2555.txt_verdict",
+    "expected_case": "Khatoon and others v State of U. P., through Principal Secretary and others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Legal cases involving Boota Singh and Others",
+    "expected_chunk_id": "C2085.txt_verdict",
+    "expected_case": "Boota Singh and Others v State of Punjab",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Khatoon and others v State of U. P., through Principal Secretary and others",
+    "expected_chunk_id": "C2555.txt_verdict",
+    "expected_case": "Khatoon and others v State of U. P., through Principal Secretary and others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about tax Act, 1961",
+    "expected_chunk_id": "C1301.txt_verdict",
+    "expected_case": "Bhupendra Ratilal Thakkar and Another v Commissioner of Income Tax, Gujarat I, and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Legal cases involving Deepak",
+    "expected_chunk_id": "C1800.txt_verdict",
+    "expected_case": "Deepak v State of Chhattisgarh",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Nandoli Mohamed Rafeeq v Union of India and others?",
+    "expected_chunk_id": "C1731.txt_verdict",
+    "expected_case": "Nandoli Mohamed Rafeeq v Union of India and others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Hotel and Lodging House Rates Central Act, 1947",
+    "expected_chunk_id": "C291.txt_verdict",
+    "expected_case": "Shivram Anand Shiroor v Radhabai Shantram Kowshik and Another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Union of India and Another v Kankuben (Dead) By Lrs. and Others",
+    "expected_chunk_id": "C1833.txt_verdict",
+    "expected_case": "Union of India and Another v Kankuben (Dead) By Lrs. and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about of the Essential Commodities Act, 1955",
+    "expected_chunk_id": "C2522.txt_verdict",
+    "expected_case": "Suraj Mal Kailash Chand and Others v Union of India and Another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case State of Uttar Pradesh v Ramesh Prasad Misra and Another",
+    "expected_chunk_id": "C580.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Ramesh Prasad Misra and Another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Vinay and others v State of Karnataka and another?",
+    "expected_chunk_id": "C1383.txt_verdict",
+    "expected_case": "Vinay and others v State of Karnataka and another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C721.txt_verdict",
+    "expected_case": "State of Tamil Nadu and Another v M.R. Alagappan and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Surjit Kaur v D.S. Kapoor and Others?",
+    "expected_chunk_id": "C2708.txt_verdict",
+    "expected_case": "Surjit Kaur v D.S. Kapoor and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Arjun and another v State of Chhattisgarh",
+    "expected_chunk_id": "C508.txt_verdict",
+    "expected_case": "Arjun and another v State of Chhattisgarh",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "only three months plus twenty eight days had expired when the petition was filed as contended by the appellant, or wheth?",
+    "expected_chunk_id": "C1312.txt_verdict",
+    "expected_case": "State Of Himachal Pradesh & Anr. v M/S Himachal Techno Engineers & Anr.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about Section 420 of the Indian Penal Code",
+    "expected_chunk_id": "C150.txt_verdict",
+    "expected_case": "Rajesh Bajaj v State Nct of Delhi and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Legal cases involving (1) Rudrappa Ramappa Jainpur and others; (2)",
+    "expected_chunk_id": "C892.txt_verdict",
+    "expected_case": "(1) Rudrappa Ramappa Jainpur and others; (2) v State Of Karnataka",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "interpretation of section 302 of the Penal Code",
+    "expected_chunk_id": "C303.txt_verdict",
+    "expected_case": "Sajjan Sharma v State Of Bihar",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Legal cases involving State of Uttar Pradesh",
+    "expected_chunk_id": "C2224.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Sheo Lal and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "interpretation of Section 37 of the said Act",
+    "expected_chunk_id": "C261.txt_verdict",
+    "expected_case": "State of Bihar v Kalika Kuer @ Kalika Singh and others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Pukhraj v D. R. Kohli?",
+    "expected_chunk_id": "C2181.txt_verdict",
+    "expected_case": "Pukhraj v D. R. Kohli",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Municipal Corporation Of Delhi, Delhi v Association Of Victims Of Uphaar Tragedy And Others?",
+    "expected_chunk_id": "C2460.txt_verdict",
+    "expected_case": "Municipal Corporation Of Delhi, Delhi v Association Of Victims Of Uphaar Tragedy And Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Parhlad and another v State of Haryana",
+    "expected_chunk_id": "C2860.txt_verdict",
+    "expected_case": "Parhlad and another v State of Haryana",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C659.txt_verdict",
+    "expected_case": "C.P. Subhash v Inspector Of Police Chennai & Ors.",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2631.txt_verdict",
+    "expected_case": "Satish Kumar Jayanti Lal Dabgar v State of Gujarat",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in C.P. Subhash v Inspector Of Police Chennai & Ors.?",
+    "expected_chunk_id": "C659.txt_verdict",
+    "expected_case": "C.P. Subhash v Inspector Of Police Chennai & Ors.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State Of Uttar Pradesh And Anr. v Kaushal Kishore Shukla",
+    "expected_chunk_id": "C1178.txt_verdict",
+    "expected_case": "State Of Uttar Pradesh And Anr. v Kaushal Kishore Shukla",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Vinay and others",
+    "expected_chunk_id": "C1383.txt_verdict",
+    "expected_case": "Vinay and others v State of Karnataka and another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in A. J. Peiris v State of Madras?",
+    "expected_chunk_id": "C2755.txt_verdict",
+    "expected_case": "A. J. Peiris v State of Madras",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Arjun and another v State of Chhattisgarh?",
+    "expected_chunk_id": "C508.txt_verdict",
+    "expected_case": "Arjun and another v State of Chhattisgarh",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case S. A. Nanjundeswara v M. S. Varlak Agrotech Private Limited",
+    "expected_chunk_id": "C785.txt_verdict",
+    "expected_case": "S. A. Nanjundeswara v M. S. Varlak Agrotech Private Limited",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case R.L. Bansal And Ors. v Union Of India And Ors.",
+    "expected_chunk_id": "C929.txt_verdict",
+    "expected_case": "R.L. Bansal And Ors. v Union Of India And Ors.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about of the Prevention of Food Adulteration Act, 1954",
+    "expected_chunk_id": "C246.txt_verdict",
+    "expected_case": "Rupak Kumar v State of Bihar and another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Mahalakshmi Sugar Mills Company Limited and Another v Union of India and Others",
+    "expected_chunk_id": "C2287.txt_verdict",
+    "expected_case": "Mahalakshmi Sugar Mills Company Limited and Another v Union of India and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Som Prakash Rekhi v Union Of India & Anr.?",
+    "expected_chunk_id": "C1198.txt_verdict",
+    "expected_case": "Som Prakash Rekhi v Union Of India & Anr.",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Indian Oil Corporation Limited and Another v Ashok Kumar Arora?",
+    "expected_chunk_id": "C1483.txt_verdict",
+    "expected_case": "Indian Oil Corporation Limited and Another v Ashok Kumar Arora",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Pratap Singh v State of Haryana",
+    "expected_chunk_id": "C353.txt_verdict",
+    "expected_case": "Pratap Singh v State of Haryana",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Rupak Kumar v State of Bihar and another",
+    "expected_chunk_id": "C246.txt_verdict",
+    "expected_case": "Rupak Kumar v State of Bihar and another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Bawa Harigir v Assistant Custodian, Evacuee Property, Bhopal",
+    "expected_chunk_id": "C2604.txt_verdict",
+    "expected_case": "Bawa Harigir v Assistant Custodian, Evacuee Property, Bhopal",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Section 498A of the Indian Penal Code",
+    "expected_chunk_id": "C255.txt_verdict",
+    "expected_case": "Eshwarappa v State of Karnataka",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2212.txt_verdict",
+    "expected_case": "Registrar, High Court of Gujarat and Another v C.G. Sharma",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in S. L. Goswami v State of Madhya Pradesh?",
+    "expected_chunk_id": "C2469.txt_verdict",
+    "expected_case": "S. L. Goswami v State of Madhya Pradesh",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Tamil Nadu and Another v M.R. Alagappan and Others",
+    "expected_chunk_id": "C721.txt_verdict",
+    "expected_case": "State of Tamil Nadu and Another v M.R. Alagappan and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of Section 149 of the Indian Penal Code",
+    "expected_chunk_id": "C1964.txt_verdict",
+    "expected_case": "Ningappa Yallappa Hosamani and Others v State of Karnataka and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "What was the verdict in Bawa Harigir v Assistant Custodian, Evacuee Property, Bhopal?",
+    "expected_chunk_id": "C2604.txt_verdict",
+    "expected_case": "Bawa Harigir v Assistant Custodian, Evacuee Property, Bhopal",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C2243.txt_verdict",
+    "expected_case": "State of Madhya Pradesh v G. C. Mandawar",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about of the Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974",
+    "expected_chunk_id": "C1531.txt_verdict",
+    "expected_case": "Moosa Husein Sanghar v State of Gujarat and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Rajaram and Others v State of Madhya Pradesh?",
+    "expected_chunk_id": "C840.txt_verdict",
+    "expected_case": "Rajaram and Others v State of Madhya Pradesh",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Section 32 of the Evidence Act",
+    "expected_chunk_id": "C580.txt_verdict",
+    "expected_case": "State of Uttar Pradesh v Ramesh Prasad Misra and Another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Jafar Imam Naqvi v Election Commission of India?",
+    "expected_chunk_id": "C2698.txt_verdict",
+    "expected_case": "Jafar Imam Naqvi v Election Commission of India",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in G. Mohan v State By Cbi, Bangalore?",
+    "expected_chunk_id": "C794.txt_verdict",
+    "expected_case": "G. Mohan v State By Cbi, Bangalore",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Section 27 of the Evidence Act",
+    "expected_chunk_id": "C508.txt_verdict",
+    "expected_case": "Arjun and another v State of Chhattisgarh",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about Section 6 of the Human Rights Act",
+    "expected_chunk_id": "C2460.txt_verdict",
+    "expected_case": "Municipal Corporation Of Delhi, Delhi v Association Of Victims Of Uphaar Tragedy And Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Kalarimadathil Unni v State of Kerala",
+    "expected_chunk_id": "C98.txt_verdict",
+    "expected_case": "Kalarimadathil Unni v State of Kerala",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Rupak Kumar v State of Bihar and another?",
+    "expected_chunk_id": "C246.txt_verdict",
+    "expected_case": "Rupak Kumar v State of Bihar and another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Kalpana Mazumdar v State of Orissa?",
+    "expected_chunk_id": "C2247.txt_verdict",
+    "expected_case": "Kalpana Mazumdar v State of Orissa",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Gaya Yadav and others v State of Bihar and others",
+    "expected_chunk_id": "C649.txt_verdict",
+    "expected_case": "Gaya Yadav and others v State of Bihar and others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in A.V.R. And Co. And Ors. v Fairfield Cooperative Housing Societyltd. And Ors?",
+    "expected_chunk_id": "C1776.txt_verdict",
+    "expected_case": "A.V.R. And Co. And Ors. v Fairfield Cooperative Housing Societyltd. And Ors",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Ghanshyam Sharma v Surendra Kumar Sharma and others?",
+    "expected_chunk_id": "C2546.txt_verdict",
+    "expected_case": "Ghanshyam Sharma v Surendra Kumar Sharma and others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Maharashtra v Manjurrya and others",
+    "expected_chunk_id": "C1065.txt_verdict",
+    "expected_case": "State of Maharashtra v Manjurrya and others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Coal India Limited And Others v Saroj Kumar Mishra?",
+    "expected_chunk_id": "C2570.txt_verdict",
+    "expected_case": "Coal India Limited And Others v Saroj Kumar Mishra",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Legal cases involving Union of India",
+    "expected_chunk_id": "C1807.txt_verdict",
+    "expected_case": "Union of India v G. Chakrapani",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Manjula Sinha v State of Uttar Pradesh and Others?",
+    "expected_chunk_id": "C2669.txt_verdict",
+    "expected_case": "Manjula Sinha v State of Uttar Pradesh and Others",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case State of Himachal Pradesh v Lekh Raj and Another",
+    "expected_chunk_id": "C1709.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Lekh Raj and Another",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of the Representation of People Act, 1951",
+    "expected_chunk_id": "C2698.txt_verdict",
+    "expected_case": "Jafar Imam Naqvi v Election Commission of India",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1709.txt_verdict",
+    "expected_case": "State of Himachal Pradesh v Lekh Raj and Another",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Somesh Tiwari v Union Of India And Others",
+    "expected_chunk_id": "C712.txt_verdict",
+    "expected_case": "Somesh Tiwari v Union Of India And Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of Section 34 of the Indian Penal Code",
+    "expected_chunk_id": "C353.txt_verdict",
+    "expected_case": "Pratap Singh v State of Haryana",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1368.txt_verdict",
+    "expected_case": "Kishan Chand & Ors v State Of U.P",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Kavita w/o Sunder Shankardas Devidasani and another v State of Maharashtra and Others",
+    "expected_chunk_id": "C131.txt_verdict",
+    "expected_case": "Kavita w/o Sunder Shankardas Devidasani and another v State of Maharashtra and Others",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C1065.txt_verdict",
+    "expected_case": "State of Maharashtra v Manjurrya and others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "legal principles involved in the case",
+    "expected_chunk_id": "C712.txt_verdict",
+    "expected_case": "Somesh Tiwari v Union Of India And Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Cases about Section 34 of the Indian Penal Code",
+    "expected_chunk_id": "C1297.txt_verdict",
+    "expected_case": "Mukul Mahto and Others v State of Jharkhand and Another",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case A. J. Peiris v State of Madras",
+    "expected_chunk_id": "C2755.txt_verdict",
+    "expected_case": "A. J. Peiris v State of Madras",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about He was also covered by a scheme under the Employees Provident Funds and Family Pension Fund Act, 1952",
+    "expected_chunk_id": "C1198.txt_verdict",
+    "expected_case": "Som Prakash Rekhi v Union Of India & Anr.",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Details about the case Yogendra @ Yogesh & Ors. v State Of Rajasthan",
+    "expected_chunk_id": "C1719.txt_verdict",
+    "expected_case": "Yogendra @ Yogesh & Ors. v State Of Rajasthan",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of section 15A of the Bombay Rent Act",
+    "expected_chunk_id": "C1776.txt_verdict",
+    "expected_case": "A.V.R. And Co. And Ors. v Fairfield Cooperative Housing Societyltd. And Ors",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "interpretation of Section 34 of the Indian Penal Code",
+    "expected_chunk_id": "C933.txt_verdict",
+    "expected_case": "Phulia Tudu And Anr v The State Of Bihar (Now Jharkhand)",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Board Of School Education v Arun Rathi",
+    "expected_chunk_id": "C668.txt_verdict",
+    "expected_case": "Board Of School Education v Arun Rathi",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Details about the case Suresh v State Of Haryana",
+    "expected_chunk_id": "C1073.txt_verdict",
+    "expected_case": "Suresh v State Of Haryana",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "interpretation of Section 420 of the Indian Penal Code",
+    "expected_chunk_id": "C150.txt_verdict",
+    "expected_case": "Rajesh Bajaj v State Nct of Delhi and Others",
+    "query_type": "legal_issue",
+    "difficulty": "hard"
+  },
+  {
+    "query": "Details about the case Girja Shankar Misra v State Of U.P.",
+    "expected_chunk_id": "C1710.txt_verdict",
+    "expected_case": "Girja Shankar Misra v State Of U.P.",
+    "query_type": "factual",
+    "difficulty": "easy"
+  },
+  {
+    "query": "What was the verdict in Mst. L.M.S. Ummu Saleema v B.B. Gujaral and Another?",
+    "expected_chunk_id": "C2787.txt_verdict",
+    "expected_case": "Mst. L.M.S. Ummu Saleema v B.B. Gujaral and Another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  },
+  {
+    "query": "Cases about Act, 1970",
+    "expected_chunk_id": "C840.txt_verdict",
+    "expected_case": "Rajaram and Others v State of Madhya Pradesh",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about The first appellant is a company incorporated under the Companies Act, 1956",
+    "expected_chunk_id": "C1483.txt_verdict",
+    "expected_case": "Indian Oil Corporation Limited and Another v Ashok Kumar Arora",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Legal cases involving Manjula Sinha",
+    "expected_chunk_id": "C2669.txt_verdict",
+    "expected_case": "Manjula Sinha v State of Uttar Pradesh and Others",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Cases about which came into being in terms of the provisions of the Bihar Reorganisation Act, 2000",
+    "expected_chunk_id": "C862.txt_verdict",
+    "expected_case": "State Of Jharkhand & Ors v Shiv Karampal Sahu",
+    "query_type": "legal_topic",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What was the verdict in Gauri Shankar Prasad v State of Bihar and Another?",
+    "expected_chunk_id": "C2815.txt_verdict",
+    "expected_case": "Gauri Shankar Prasad v State of Bihar and Another",
+    "query_type": "verdict_specific",
+    "difficulty": "easy"
+  }
+]

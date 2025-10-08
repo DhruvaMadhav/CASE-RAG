@@ -1,0 +1,14 @@
+# Pycache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large data files (exclude embeddings and datasets)
+/embedding models/**/*.pkl
+/embedding models/**/*.pickle
+/embedding models/**/*.index
+/embedding models/**/*.faiss
+
+# Dataset (exclude large original datasets)
+/Object_casedocs/

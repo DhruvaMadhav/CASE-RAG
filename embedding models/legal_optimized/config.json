@@ -1,0 +1,7 @@
+{
+  "model_name": "multi-qa-MiniLM-L6-cos-v1",
+  "total_chunks": 18521,
+  "embedding_dimension": 384,
+  "purpose": "legal_qa_retrieval",
+  "optimized_for": "question_answer_matching"
+}

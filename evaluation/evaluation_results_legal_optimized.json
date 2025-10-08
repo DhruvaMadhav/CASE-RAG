@@ -1,0 +1,158 @@
+{
+  "evaluation_parameters": {
+    "total_queries": 400,
+    "k_values": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "model": "multi-qa-MiniLM-L6-cos-v1 (Legal Optimized)"
+  },
+  "results_by_k": {
+    "k_1": {
+      "k": 1,
+      "overall": {
+        "precision@k": 0.61,
+        "recall@k": 0.61,
+        "mrr": 0.61,
+        "hit_rate": 0.61
+      },
+      "by_query_type": {
+        "legal_issue": {
+          "count": 100,
+          "precision@k": 0.07,
+          "recall@k": 0.07,
+          "hit_rate": 0.07
+        },
+        "legal_topic": {
+          "count": 100,
+          "precision@k": 0.42,
+          "recall@k": 0.42,
+          "hit_rate": 0.42
+        },
+        "factual": {
+          "count": 100,
+          "precision@k": 0.99,
+          "recall@k": 0.99,
+          "hit_rate": 0.99
+        },
+        "verdict_specific": {
+          "count": 100,
+          "precision@k": 0.96,
+          "recall@k": 0.96,
+          "hit_rate": 0.96
+        }
+      },
+      "total_queries": 400
+    },
+    "k_3": {
+      "k": 3,
+      "overall": {
+        "precision@k": 0.545,
+        "recall@k": 0.6525,
+        "mrr": 0.6275,
+        "hit_rate": 0.6525
+      },
+      "by_query_type": {
+        "legal_issue": {
+          "count": 100,
+          "precision@k": 0.05333333333333333,
+          "recall@k": 0.11,
+          "hit_rate": 0.11
+        },
+        "legal_topic": {
+          "count": 100,
+          "precision@k": 0.36666666666666664,
+          "recall@k": 0.5,
+          "hit_rate": 0.5
+        },
+        "factual": {
+          "count": 100,
+          "precision@k": 0.8966666666666667,
+          "recall@k": 1.0,
+          "hit_rate": 1.0
+        },
+        "verdict_specific": {
+          "count": 100,
+          "precision@k": 0.8633333333333333,
+          "recall@k": 1.0,
+          "hit_rate": 1.0
+        }
+      },
+      "total_queries": 400
+    },
+    "k_5": {
+      "k": 5,
+      "overall": {
+        "precision@k": 0.435,
+        "recall@k": 0.66,
+        "mrr": 0.629125,
+        "hit_rate": 0.66
+      },
+      "by_query_type": {
+        "legal_issue": {
+          "count": 100,
+          "precision@k": 0.04,
+          "recall@k": 0.13,
+          "hit_rate": 0.13
+        },
+        "legal_topic": {
+          "count": 100,
+          "precision@k": 0.306,
+          "recall@k": 0.51,
+          "hit_rate": 0.51
+        },
+        "factual": {
+          "count": 100,
+          "precision@k": 0.718,
+          "recall@k": 1.0,
+          "hit_rate": 1.0
+        },
+        "verdict_specific": {
+          "count": 100,
+          "precision@k": 0.6759999999999999,
+          "recall@k": 1.0,
+          "hit_rate": 1.0
+        }
+      },
+      "total_queries": 400
+    },
+    "k_10": {
+      "k": 10,
+      "overall": {
+        "precision@k": 0.2685,
+        "recall@k": 0.6725,
+        "mrr": 0.6308710317460318,
+        "hit_rate": 0.6725
+      },
+      "by_query_type": {
+        "legal_issue": {
+          "count": 100,
+          "precision@k": 0.027000000000000003,
+          "recall@k": 0.16,
+          "hit_rate": 0.16
+        },
+        "legal_topic": {
+          "count": 100,
+          "precision@k": 0.192,
+          "recall@k": 0.53,
+          "hit_rate": 0.53
+        },
+        "factual": {
+          "count": 100,
+          "precision@k": 0.45299999999999996,
+          "recall@k": 1.0,
+          "hit_rate": 1.0
+        },
+        "verdict_specific": {
+          "count": 100,
+          "precision@k": 0.402,
+          "recall@k": 1.0,
+          "hit_rate": 1.0
+        }
+      },
+      "total_queries": 400
+    }
+  }
+}

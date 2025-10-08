@@ -1,0 +1,67 @@
+{
+  "generated_at": "2025-10-06T00:24:36.694057",
+  "models_identified": {
+    "original": "Original Model",
+    "optimized": "Legal Optimized Model"
+  },
+  "models_comparison": {
+    "Original": {
+      "overall_performance": {
+        "recall@5": 0.4325,
+        "precision@5": 0.09700000000000002,
+        "hit_rate@5": 0.4325,
+        "mrr": 0.4094583333333333
+      },
+      "query_type_performance": {
+        "legal_issue": {
+          "hit_rate": 0.1,
+          "precision": 0.024000000000000004
+        },
+        "verdict_specific": {
+          "hit_rate": 0.55,
+          "precision": 0.14
+        },
+        "legal_topic": {
+          "hit_rate": 0.23,
+          "precision": 0.05
+        },
+        "factual": {
+          "hit_rate": 0.85,
+          "precision": 0.17400000000000002
+        }
+      }
+    },
+    "Legal Optimized": {
+      "overall_performance": {
+        "recall@5": 0.66,
+        "precision@5": 0.435,
+        "hit_rate@5": 0.66,
+        "mrr": 0.629125
+      },
+      "query_type_performance": {
+        "legal_issue": {
+          "hit_rate": 0.13,
+          "precision": 0.04
+        },
+        "verdict_specific": {
+          "hit_rate": 1.0,
+          "precision": 0.6759999999999999
+        },
+        "legal_topic": {
+          "hit_rate": 0.51,
+          "precision": 0.306
+        },
+        "factual": {
+          "hit_rate": 1.0,
+          "precision": 0.718
+        }
+      }
+    }
+  },
+  "improvement_summary": {
+    "recall@5_improvement": "+22.8%",
+    "hit_rate@5_improvement": "+22.8%",
+    "precision@5_improvement": "+33.8%",
+    "legal_topics_improvement": "+28.0%"
+  }
+}
